@@ -1,0 +1,20 @@
+{
+  "name": "pyte",
+  "package": "pyte",
+  "version": "1.0.0",
+  "title": "مكتبة pyte — مكتبة pyte للغة APL للغة APL",
+  "description": "مكتبة pyte للغة APL. كلمات عربية للغة APL تلف حزمة pyte.",
+  "entry": "pyte_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyte"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyte"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyte"
+}
