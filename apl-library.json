@@ -3,7 +3,7 @@
  "package": "pyte",
  "version": "1.0.0",
  "title": "مكتبة pyte للغة APL",
- "description": "مكتبة pyte للغة APL. كلمات عربية للغة APL تلف حزمة pyte.",
+ "description": "محاكاة طرفية متوافقة بأسماء عربية: الشاشات والتدفّقات والمحارف.",
  "entry": "pyte_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
